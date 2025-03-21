@@ -1,9 +1,0 @@
-[**timeops-manager-backend**](../Home.md)
-
-***
-
-# Variable: client
-
-> `const` **client**: `PrismaClient`\<`PrismaClientOptions`, `never`, `DefaultArgs`\>
-
-Defined in: [src/client.ts:11](https://github.com/TomSoerr/TimeOps-Manager-Backend/blob/main/src/client.ts#L11)
