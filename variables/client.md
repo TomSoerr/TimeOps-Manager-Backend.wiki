@@ -1,8 +1,6 @@
-[**timeops-manager-backend**](../README.md)
+[**timeops-manager-backend**](../Home.md)
 
 ***
-
-[timeops-manager-backend](../globals.md) / client
 
 # Variable: client
 
