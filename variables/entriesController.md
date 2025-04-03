@@ -6,9 +6,12 @@
 
 > `const` **entriesController**: `object`
 
-Defined in: [controllers/entriesController.ts:9](https://github.com/TomSoerr/TimeOps-Manager-Backend/blob/c4e774f748d4aa92e561f57baf7a4cc047069c3e/src/controllers/entriesController.ts#L9)
+Defined in: [src/controllers/entriesController.ts:19](https://github.com/TomSoerr/TimeOps-Manager-Backend/blob/baf1311f92234eba80d8b45d5ff2fbf31c5c2d0d/src/controllers/entriesController.ts#L19)
 
 Controller for managing entries.
+
+This controller provides endpoints for managing time entries, including
+creating, updating, deleting, and retrieving entries.
 
 ## Type declaration
 
@@ -18,23 +21,29 @@ Controller for managing entries.
 
 Create a new entry.
 
+This function validates the request body, checks for overlapping entries,
+and creates a new time entry for the authenticated user.
+
 #### Param
 
-The Express request object.
+The Express request object. Assumes `userId` is set by the authentication middleware.
 
 #### Param
 
 The Express response object.
 
-### endRunningEntry
+### deleteAllEntries
 
-> **endRunningEntry**: `RequestHandler`\<`ParamsDictionary`, `any`, `any`, `ParsedQs`, `Record`\<`string`, `any`\>\>
+> **deleteAllEntries**: `RequestHandler`\<`ParamsDictionary`, `any`, `any`, `ParsedQs`, `Record`\<`string`, `any`\>\>
 
-End the currently running entry.
+Delete all entries for the authenticated user.
+
+This function deletes all time entries for the authenticated user.
+It also triggers an SSE event to notify clients of the change.
 
 #### Param
 
-The Express request object.
+The Express request object. Assumes `userId` is set by the authentication middleware.
 
 #### Param
 
@@ -46,51 +55,13 @@ The Express response object.
 
 Get entries for the last 3 months.
 
-#### Param
-
-The Express request object.
-
-#### Param
-
-The Express response object.
-
-### getNfcPage
-
-> **getNfcPage**: `RequestHandler`\<`ParamsDictionary`, `any`, `any`, `ParsedQs`, `Record`\<`string`, `any`\>\>
-
-Serve the NFC webpage.
+This function retrieves all time entries for the authenticated user
+within the last 3 months. The entries are sorted in descending order
+by their start time.
 
 #### Param
 
-The Express request object.
-
-#### Param
-
-The Express response object.
-
-### getRunningEntry
-
-> **getRunningEntry**: `RequestHandler`\<`ParamsDictionary`, `any`, `any`, `ParsedQs`, `Record`\<`string`, `any`\>\>
-
-Get the currently running entry, if available.
-
-#### Param
-
-The Express request object.
-
-#### Param
-
-The Express response object.
-
-### startRunningEntry
-
-> **startRunningEntry**: `RequestHandler`\<`ParamsDictionary`, `any`, `any`, `ParsedQs`, `Record`\<`string`, `any`\>\>
-
-Start a new running entry.
-
-#### Param
-
-The Express request object.
+The Express request object. Assumes `userId` is set by the authentication middleware.
 
 #### Param
 
@@ -102,9 +73,12 @@ The Express response object.
 
 Update an entry.
 
+This function validates the request body, checks for overlapping entries,
+and updates an existing time entry for the authenticated user.
+
 #### Param
 
-The Express request object.
+The Express request object. Assumes `userId` is set by the authentication middleware.
 
 #### Param
 

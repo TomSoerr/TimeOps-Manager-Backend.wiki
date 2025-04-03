@@ -6,4 +6,4 @@
 
 > `const` **client**: `PrismaClient`\<`PrismaClientOptions`, `never`, `DefaultArgs`\>
 
-Defined in: [client.ts:11](https://github.com/TomSoerr/TimeOps-Manager-Backend/blob/c4e774f748d4aa92e561f57baf7a4cc047069c3e/src/client.ts#L11)
+Defined in: [src/client.ts:11](https://github.com/TomSoerr/TimeOps-Manager-Backend/blob/baf1311f92234eba80d8b45d5ff2fbf31c5c2d0d/src/client.ts#L11)

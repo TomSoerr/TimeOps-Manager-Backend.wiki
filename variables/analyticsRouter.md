@@ -6,7 +6,9 @@
 
 > `const` **analyticsRouter**: `Router`
 
-Defined in: [routes/analyticsRouter.ts:10](https://github.com/TomSoerr/TimeOps-Manager-Backend/blob/c4e774f748d4aa92e561f57baf7a4cc047069c3e/src/routes/analyticsRouter.ts#L10)
+Defined in: [src/routes/analyticsRouter.ts:12](https://github.com/TomSoerr/TimeOps-Manager-Backend/blob/baf1311f92234eba80d8b45d5ff2fbf31c5c2d0d/src/routes/analyticsRouter.ts#L12)
 
 The `analyticsRouter` handles routes related to analytics data.
-It provides endpoints for retrieving analytics and generating analytics PDFs.
+
+This router provides endpoints for retrieving analytics data, such as
+daily, weekly, and monthly summaries, as well as tag-based summaries.
